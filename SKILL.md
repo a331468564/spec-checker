@@ -8,6 +8,14 @@ allowed-tools:
   - Bash
   - Agent
 ---
+<!-- DOC_META
+lifecycle:  long-term
+audience:   agent
+write_when: Check rules or best practices change
+read_when:  Invoking /spec-checker or reviewing instruction files
+delete_when: Never
+-->
+
 
 # Spec Checker（指令文件规范检查官）
 
